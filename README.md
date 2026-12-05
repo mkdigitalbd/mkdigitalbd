@@ -1,16 +1,53 @@
-## Hi there 👋
+ Hi, I'm Monoara Khatun 👋
 
-<!--
-**mkdigitalbd/mkdigitalbd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ CSE Student | Digital Marketing | Computer Hardware
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science and Engineering student with a Diploma in Computer Technology.
+
+I have experience in Digital Marketing through internship training and a good understanding of Computer Hardware and Troubleshooting.
+
+I'm interested in technology, IT solutions, programming, and digital business.
+
+
+
+ 🎓 Education
+- Diploma in Computer Technology — Completed
+- BSc in Computer Science & Engineering — Ongoing
+- Northern University Bangladesh
+
+ 💼 Experience
+- Digital Marketing Intern
+- Knowledge of SEO and Facebook Ads
+- Computer Hardware & Troubleshooting
+
+ 💻 Technical Interests
+- Computer Hardware
+- Hardware Troubleshooting
+- C Programming
+- Data Structures
+- Software Development
+
+ 📢 Digital Marketing Skills
+- Search Engine Optimization (SEO)
+- Facebook Ads
+- Digital Marketing Fundamentals
+
+ 🌱 Currently Learning
+- C Programming
+- Data Structures & Algorithms
+- Git & GitHub
+
+ 🎯 Career Goals
+- Develop strong technical skills
+- Explore IT and Software Development
+- Build practical projects
+- Grow as a technology professional
+
+ 📫 Connect With Me
+- GitHub: https://github.com/your-mkdigitalbd
+
+
+
+Learning, exploring, and growing in technology.
