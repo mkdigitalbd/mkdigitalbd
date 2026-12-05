@@ -46,7 +46,7 @@ I'm interested in technology, IT solutions, programming, and digital business.
 - Grow as a technology professional
 
  📫 Connect With Me
-- GitHub: https://github.com/your-mkdigitalbd
+- GitHub: https://github.com/mkdigitalbd
 
 
 
